@@ -1,3 +1,94 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-1",
+      "description": "A person singing passionately into a microphone on a dimly lit stage.",
+      "imageUrl": "https://picsum.photos/seed/hero1/1200/800",
+      "imageHint": "singer stage"
+    },
+    {
+      "id": "creator-1",
+      "description": "Portrait of a smiling female dancer.",
+      "imageUrl": "https://picsum.photos/seed/creator1/100/100",
+      "imageHint": "dancer portrait"
+    },
+    {
+      "id": "creator-2",
+      "description": "Portrait of a male musician with a guitar.",
+      "imageUrl": "https://picsum.photos/seed/creator2/100/100",
+      "imageHint": "musician portrait"
+    },
+    {
+      "id": "creator-3",
+      "description": "Portrait of a female artist holding a paintbrush.",
+      "imageUrl": "https://picsum.photos/seed/creator3/100/100",
+      "imageHint": "artist portrait"
+    },
+    {
+      "id": "creator-4",
+      "description": "Portrait of a male comedian on stage.",
+      "imageUrl": "https://picsum.photos/seed/creator4/100/100",
+      "imageHint": "comedian stage"
+    },
+    {
+      "id": "video-1",
+      "description": "A person playing an acoustic guitar in a cozy room.",
+      "imageUrl": "https://picsum.photos/seed/video1/640/360",
+      "imageHint": "guitar room"
+    },
+    {
+      "id": "video-2",
+      "description": "A person hip-hop dancing in an urban environment.",
+      "imageUrl": "https://picsum.photos/seed/video2/640/360",
+      "imageHint": "hip-hop dance"
+    },
+    {
+      "id": "video-3",
+      "description": "A stand-up comedian telling jokes to a crowd.",
+      "imageUrl": "https://picsum.photos/seed/video3/640/360",
+      "imageHint": "stand-up comedy"
+    },
+    {
+      "id": "video-4",
+      "description": "A chef preparing a gourmet dish in a modern kitchen.",
+      "imageUrl": "https://picsum.photos/seed/video4/640/360",
+      "imageHint": "chef kitchen"
+    },
+    {
+      "id": "video-5",
+      "description": "A fitness instructor leading a high-intensity workout.",
+      "imageUrl": "https://picsum.photos/seed/video5/640/360",
+      "imageHint": "fitness workout"
+    },
+    {
+      "id": "video-6",
+      "description": "A magician performing a card trick.",
+      "imageUrl": "https://picsum.photos/seed/video6/640/360",
+      "imageHint": "magic trick"
+    },
+    {
+      "id": "category-music",
+      "description": "A collection of various musical instruments.",
+      "imageUrl": "https://picsum.photos/seed/catmusic/400/200",
+      "imageHint": "musical instruments"
+    },
+    {
+      "id": "category-dance",
+      "description": "Silhouettes of dancers in various poses.",
+      "imageUrl": "https://picsum.photos/seed/catdance/400/200",
+      "imageHint": "dancers silhouette"
+    },
+    {
+      "id": "category-art",
+      "description": "A painter's palette with various colors.",
+      "imageUrl": "https://picsum.photos/seed/catart/400/200",
+      "imageHint": "paint palette"
+    },
+    {
+      "id": "category-comedy",
+      "description": "A classic microphone on a stage.",
+      "imageUrl": "https://picsum.photos/seed/catcomedy/400/200",
+      "imageHint": "stage microphone"
+    }
+  ]
 }
